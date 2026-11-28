@@ -800,7 +800,7 @@ function Site() {
       </a>
 
       <header className="topbar">
-        <a className="brand" href="#top" aria-label="Autumn Byte Guild, home">
+        <a className="brand" href="#top" aria-label="Autumn Byte Guild!, home">
           <span className="brand-mark" aria-hidden="true">
             AB
           </span>
