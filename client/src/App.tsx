@@ -30,7 +30,7 @@ const members: Member[] = [
     accent: "orange",
     name: "Punnawit (Beam) Surarak",
     role: "Backend, AI integration, database, CI/CD",
-    description: "Third-year AI Engineering and Data Science student at Bangkok University.",
+    description: "Second-year AI Engineering and Data Science student at Bangkok University.",
     skills: ["Python", "Machine Learning", "Computer Vision", "Full-stack"],
     projects: [
       {
