@@ -804,7 +804,7 @@ function Site() {
           <span className="brand-mark" aria-hidden="true">
             AB
           </span>
-          <span>Autumn Byte Guild</span>
+          <span>Autumn Byte Guild!</span>
         </a>
         <nav aria-label="Main navigation">
           <a href="#about">About us</a>
