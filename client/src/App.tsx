@@ -52,7 +52,7 @@ const members: Member[] = [
   },
   // Keep this list in sync with server/data/portfolio.json (the AI reads that file).
   {
-    number: "02",
+    number: "03",
     initials: "PP",
     accent: "purple",
     name: "Pitchayuth Pitchayakasorn",
